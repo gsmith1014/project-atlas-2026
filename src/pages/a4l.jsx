@@ -462,7 +462,7 @@ export function A4LPage() {
               <div className="a4l-stat-label">Cardiovascular features mapped</div>
             </div>
             <div className="a4l-stat-cell">
-              <div className="a4l-stat-val"><span className="a4l-counter" data-target="8000" data-suffix=" Hz">0</span></div>
+              <div className="a4l-stat-val"><span className="a4l-counter" data-target="8000" data-suffix={" Hz"}>0</span></div>
               <div className="a4l-stat-label">Signal sampling resolution</div>
             </div>
             <div className="a4l-stat-cell">
