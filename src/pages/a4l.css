@@ -132,7 +132,7 @@
 .a4l-page .a4l-stats-top { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 48px; flex-wrap: wrap; }
 .a4l-page .a4l-stats-h2 { font-family: var(--f-d); font-weight: 700; font-size: clamp(24px,2.8vw,42px); letter-spacing: -.02em; }
 .a4l-page .a4l-stats-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: 2px; background: var(--rule); border: 1px solid var(--rule); }
-.a4l-page .a4l-stat-cell { background: var(--bg-2); padding: 36px 24px; }
+.a4l-page .a4l-stat-cell { background: var(--bg-2); padding: 36px 24px; min-width: 0; }
 .a4l-page .a4l-stat-val { font-family: var(--f-m); font-size: clamp(28px,2.8vw,42px); font-weight: 700; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .a4l-page .a4l-stat-label { font-family: var(--f-m); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-2); margin-top: 10px; line-height: 1.45; }
 .a4l-page .a4l-stat-cell:nth-child(1) .a4l-stat-val { color: var(--cyan); }
