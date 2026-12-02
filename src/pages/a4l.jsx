@@ -607,21 +607,18 @@ export function A4LPage() {
               <div className="a4l-engage-n">1</div>
               <div className="a4l-engage-title">Explore</div>
               <p className="a4l-engage-body">Run A4L feature families on a de-identified data set to surface candidate cohorts before committing to a development roadmap.</p>
-              <div className="a4l-engage-badge">Low lift · fast read-out</div>
               <a href="mailto:info@corvista.com?subject=Explore%3A%20A4L%20partnership" className="a4l-pct-link">Start a conversation →</a>
             </div>
             <div className="a4l-engage-card">
               <div className="a4l-engage-n">2</div>
               <div className="a4l-engage-title">Co-develop</div>
               <p className="a4l-engage-body">Build consumer insights and clinical indications on a shared roadmap. Each party brings what the other can't replicate.</p>
-              <div className="a4l-engage-badge">Shared roadmap · shared upside</div>
               <a href="mailto:info@corvista.com?subject=Co-develop%3A%20A4L%20partnership" className="a4l-pct-link">Partnership inquiry →</a>
             </div>
             <div className="a4l-engage-card">
               <div className="a4l-engage-n">3</div>
               <div className="a4l-engage-title">Connect the continuum</div>
               <p className="a4l-engage-body">Wellness signals route people to clinical testing and specialty care — closing the loop from consumer monitoring to treatment.</p>
-              <div className="a4l-engage-badge">Shared pathways · shared upside</div>
               <a href="mailto:info@corvista.com?subject=Connect%3A%20A4L%20partnership" className="a4l-pct-link">Strategic inquiry →</a>
             </div>
           </div>
