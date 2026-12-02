@@ -406,23 +406,13 @@ export function A4LPage() {
               <div className="a4l-path-track">Consumer · Regulated</div>
               <div className="a4l-path-title">Early disease indicators</div>
               <div className="a4l-path-desc">A notification to see a doctor when patterns consistent with heart failure, hypertrophy, or vascular disease are detected on a consumer device.</div>
-              <div className="a4l-path-badge">FDA clearance path · Apple AFib precedent</div>
+              <div className="a4l-path-badge">FDA clearance required · regulated SaMD pathway</div>
             </div>
             <div className="a4l-path a4l-prescription">
               <div className="a4l-path-track">Prescription · Diagnostic</div>
               <div className="a4l-path-title">Cleared indications in the clinic</div>
               <div className="a4l-path-desc">CAD, PH, and elevated PCWP cleared today. Heart failure and new indications in development. CorVista demonstrates this at the point of care.</div>
               <div className="a4l-path-badge">FDA-cleared today</div>
-            </div>
-          </div>
-          <div className="a4l-flywheel a4l-reveal" style={{transitionDelay:'.15s'}}>
-            <div className="a4l-fw-label">The flywheel — each path strengthens the others</div>
-            <div className="a4l-fw-steps">
-              <div className="a4l-fw-step"><span className="a4l-fw-n">1</span>Wellness data surfaces candidate cohorts at scale</div>
-              <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="rgba(0,200,255,.45)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
-              <div className="a4l-fw-step"><span className="a4l-fw-n">2</span>Clinical testing adds physiological labels to them</div>
-              <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="rgba(0,200,255,.45)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
-              <div className="a4l-fw-step"><span className="a4l-fw-n">3</span>Labels sharpen consumer indicators and wellness scores</div>
             </div>
           </div>
         </div>
