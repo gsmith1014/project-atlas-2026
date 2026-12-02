@@ -352,37 +352,77 @@ export function A4LPage() {
         </div>
       </section>
 
-      {/* PARTNERSHIP APPLICATIONS */}
-      <section className="a4l-stake" id="a4l-partner">
+      {/* DATA STRATEGY */}
+      <section className="a4l-ds-band">
         <div className="a4l-inner">
           <div className="a4l-reveal">
-            <div className="a4l-slabel">Who we work with</div>
-            <h2 className="a4l-stake-h2">The same map.<br /><em>Countless applications.</em></h2>
+            <div className="a4l-slabel">The data strategy</div>
+            <h2 className="a4l-ds-h2">Consumer data at scale. A4L's science. Algorithms that couldn't exist otherwise.</h2>
           </div>
-          <div className="a4l-stake-grid a4l-reveal" style={{transitionDelay:'.08s'}}>
-            <div className="a4l-stake-col">
-              <div className="a4l-stake-name"><div className="a4l-stake-dot" />Consumer health &amp; wearables</div>
-              <div className="a4l-stake-items">
-                <div className="a4l-stake-item"><strong>Cardiovascular intelligence for the wrist</strong>Your device captures biosignals. We tell you what they mean — indicators no current wearable has mapped.</div>
-                <div className="a4l-stake-item"><strong>Longitudinal health tracking</strong>Day-over-day cardiovascular trending that goes far beyond heart rate or SpO2.</div>
-                <div className="a4l-stake-item"><strong>Precision calibration reference</strong>The CorVista capture platform provides a high-fidelity reference against which continuous monitoring devices can be calibrated and given real clinical grounding.</div>
-              </div>
+          <div className="a4l-ds-flow a4l-reveal" style={{transitionDelay:'.1s'}}>
+            <div className="a4l-ds-node a4l-ds-partner">
+              <div className="a4l-ds-eyebrow">Your platform · Input</div>
+              <div className="a4l-ds-ntitle">Consumer data streams</div>
+              <div className="a4l-ds-ndesc">CGM, wearables, activity — vast volume, few clinical labels</div>
             </div>
-            <div className="a4l-stake-col">
-              <div className="a4l-stake-name"><div className="a4l-stake-dot" />Medical devices &amp; diagnostics</div>
-              <div className="a4l-stake-items">
-                <div className="a4l-stake-item"><strong>Build on FDA-validated IP</strong>Our feature map and 95+ patents can be the science behind your product. CorVista demonstrates what's possible.</div>
-                <div className="a4l-stake-item"><strong>Monitoring applications</strong>Post-surgical, chronic disease, remote — the same phase-space precision that detects disease can track its course longitudinally.</div>
-                <div className="a4l-stake-item"><strong>Accelerated development</strong>Skip years of regulatory navigation. We've already been there — and cleared three indications.</div>
-              </div>
+            <div className="a4l-ds-arr" aria-hidden="true">›</div>
+            <div className="a4l-ds-node a4l-ds-cv">
+              <div className="a4l-ds-eyebrow">A4L · Featurize</div>
+              <div className="a4l-ds-ntitle">Feature families</div>
+              <div className="a4l-ds-ndesc">Raw signals become 3,300+ structured features grouped by physiological domain</div>
             </div>
-            <div className="a4l-stake-col">
-              <div className="a4l-stake-name"><div className="a4l-stake-dot" />Research &amp; clinical applications</div>
-              <div className="a4l-stake-items">
-                <div className="a4l-stake-item"><strong>Cardiovascular phenotyping</strong>The most precise non-invasive cardiovascular phenotyping available — for drug development, population studies, or biomarker discovery.</div>
-                <div className="a4l-stake-item"><strong>Custom algorithm development</strong>3,300+ features, 10,000+ patients, invasive ground-truth labels. Train on our data or bring your own problem.</div>
-                <div className="a4l-stake-item"><strong>Novel endpoint development</strong>Define and validate cardiovascular endpoints with measurement precision and a validation record regulators recognize.</div>
-              </div>
+            <div className="a4l-ds-arr" aria-hidden="true">›</div>
+            <div className="a4l-ds-node a4l-ds-cv">
+              <div className="a4l-ds-eyebrow">A4L · Filter</div>
+              <div className="a4l-ds-ntitle">Coherent cohorts</div>
+              <div className="a4l-ds-ndesc">Feature families sort large populations into tight physiological groups — signal found, noise left behind</div>
+            </div>
+            <div className="a4l-ds-arr" aria-hidden="true">›</div>
+            <div className="a4l-ds-node a4l-ds-together">
+              <div className="a4l-ds-eyebrow">Together · Build</div>
+              <div className="a4l-ds-ntitle">Algorithms at speed</div>
+              <div className="a4l-ds-ndesc">Small-data ML trains on the cohort, not the whole set. White-label delivery in your product.</div>
+              <div className="a4l-ds-metric">88% faster</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* THREE PATHS TO MARKET */}
+      <section className="a4l-paths-band" id="a4l-partner">
+        <div className="a4l-inner">
+          <div className="a4l-reveal">
+            <div className="a4l-slabel">One engine, three paths to market</div>
+            <h2 className="a4l-paths-h2">The same feature set powers wellness insight, early disease detection, and prescription diagnostics.</h2>
+          </div>
+          <div className="a4l-paths-grid a4l-reveal" style={{transitionDelay:'.08s'}}>
+            <div className="a4l-path a4l-wellness">
+              <div className="a4l-path-track">Consumer · Wellness</div>
+              <div className="a4l-path-title">Personal performance by family</div>
+              <div className="a4l-path-desc">Each person's cardiovascular scores by feature family, trended against their own baseline — no disease claim, no regulatory burden.</div>
+              <div className="a4l-path-badge">No clearance needed · Fastest</div>
+            </div>
+            <div className="a4l-path a4l-regulated">
+              <div className="a4l-path-track">Consumer · Regulated</div>
+              <div className="a4l-path-title">Early disease indicators</div>
+              <div className="a4l-path-desc">A notification to see a doctor when patterns consistent with heart failure, hypertrophy, or vascular disease are detected on a consumer device.</div>
+              <div className="a4l-path-badge">FDA clearance path · Apple AFib precedent</div>
+            </div>
+            <div className="a4l-path a4l-prescription">
+              <div className="a4l-path-track">Prescription · Diagnostic</div>
+              <div className="a4l-path-title">Cleared indications in the clinic</div>
+              <div className="a4l-path-desc">CAD, PH, and elevated PCWP cleared today. Heart failure and new indications in development. CorVista demonstrates this at the point of care.</div>
+              <div className="a4l-path-badge">FDA-cleared today</div>
+            </div>
+          </div>
+          <div className="a4l-flywheel a4l-reveal" style={{transitionDelay:'.15s'}}>
+            <div className="a4l-fw-label">The flywheel — each path strengthens the others</div>
+            <div className="a4l-fw-steps">
+              <div className="a4l-fw-step"><span className="a4l-fw-n">1</span>Wellness data surfaces candidate cohorts at scale</div>
+              <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="rgba(0,200,255,.45)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
+              <div className="a4l-fw-step"><span className="a4l-fw-n">2</span>Clinical testing adds physiological labels to them</div>
+              <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="rgba(0,200,255,.45)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
+              <div className="a4l-fw-step"><span className="a4l-fw-n">3</span>Labels sharpen consumer indicators and wellness scores</div>
             </div>
           </div>
         </div>
@@ -440,7 +480,7 @@ export function A4LPage() {
               <div className="a4l-stat-label">Heartbeats analyzed per test</div>
             </div>
             <div className="a4l-stat-cell">
-              <div className="a4l-stat-val"><span className="a4l-counter" data-target="10000" data-suffix="+">0</span></div>
+              <div className="a4l-stat-val"><span className="a4l-counter" data-target="14000" data-suffix="+">0</span></div>
               <div className="a4l-stat-label">Patients in research dataset</div>
             </div>
             <div className="a4l-stat-cell">
@@ -569,24 +609,30 @@ export function A4LPage() {
         <div className="a4l-inner">
           <div className="a4l-reveal">
             <div className="a4l-slabel">Work with us</div>
-            <h2 className="a4l-pct-h2">Ready to explore a partnership?</h2>
-            <p className="a4l-pct-sub">Consumer health, academic research, regulated medtech. Tell us what you're building — we'll connect you with the right people.</p>
+            <h2 className="a4l-pct-h2">Three ways to start.</h2>
+            <p className="a4l-pct-sub">Each builds on the last. Begin anywhere — the platform is ready.</p>
           </div>
-          <div className="a4l-pct-grid a4l-reveal" style={{transitionDelay:'.08s'}}>
-            <div className="a4l-pct-card">
-              <div className="a4l-pct-cat">Consumer health &amp; wearables</div>
-              <p className="a4l-pct-desc">A4L's feature map offers signal depth no current wearable uses. The CorVista capture platform can also serve as a calibration reference for continuous monitoring devices.</p>
-              <a href="mailto:info@corvista.com?subject=Partnership%20inquiry%3A%20Consumer%20health%20%26%20wearables" className="a4l-pct-link">Start a conversation →</a>
+          <div className="a4l-engage-grid a4l-reveal" style={{transitionDelay:'.08s'}}>
+            <div className="a4l-engage-card">
+              <div className="a4l-engage-n">1</div>
+              <div className="a4l-engage-title">Explore</div>
+              <p className="a4l-engage-body">Run A4L feature families on a de-identified data set to surface candidate cohorts before committing to a development roadmap.</p>
+              <div className="a4l-engage-badge">Low lift · fast read-out</div>
+              <a href="mailto:info@corvista.com?subject=Explore%3A%20A4L%20partnership" className="a4l-pct-link">Start a conversation →</a>
             </div>
-            <div className="a4l-pct-card">
-              <div className="a4l-pct-cat">Academic &amp; research institutions</div>
-              <p className="a4l-pct-desc">Research collaboration, dataset access, co-developed study methodologies. The A4L team actively works with academic partners.</p>
-              <a href="mailto:info@corvista.com?subject=Research%20collaboration%20inquiry" className="a4l-pct-link">Research inquiry →</a>
+            <div className="a4l-engage-card">
+              <div className="a4l-engage-n">2</div>
+              <div className="a4l-engage-title">Co-develop</div>
+              <p className="a4l-engage-body">Build consumer insights and clinical indications on a shared roadmap. Each party brings what the other can't replicate.</p>
+              <div className="a4l-engage-badge">Shared roadmap · shared upside</div>
+              <a href="mailto:info@corvista.com?subject=Co-develop%3A%20A4L%20partnership" className="a4l-pct-link">Partnership inquiry →</a>
             </div>
-            <div className="a4l-pct-card">
-              <div className="a4l-pct-cat">Medtech &amp; regulated healthcare</div>
-              <p className="a4l-pct-desc">IP licensing, co-development, and algorithm services built on a patent portfolio and FDA clearance record that takes years to replicate from scratch.</p>
-              <a href="mailto:info@corvista.com?subject=IP%20licensing%20and%20partnership%20inquiry" className="a4l-pct-link">Licensing inquiry →</a>
+            <div className="a4l-engage-card">
+              <div className="a4l-engage-n">3</div>
+              <div className="a4l-engage-title">Connect the continuum</div>
+              <p className="a4l-engage-body">Wellness signals route people to clinical testing and specialty care — closing the loop from consumer monitoring to treatment.</p>
+              <div className="a4l-engage-badge">Shared pathways · shared upside</div>
+              <a href="mailto:info@corvista.com?subject=Connect%3A%20A4L%20partnership" className="a4l-pct-link">Strategic inquiry →</a>
             </div>
           </div>
           <div className="a4l-pct-contact a4l-reveal" style={{transitionDelay:'.16s'}}>
